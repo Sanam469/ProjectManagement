@@ -31,7 +31,7 @@ const sendEmail = async function (options) {
   };
 
   try {
-    transporter.sendEmail(mail);
+    await transporter.sendMail(mail);
   } catch (error) {
     console.error(
       "Email servie failed siliently. Kindly check your enviournment varibles.",
